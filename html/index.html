@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<title>Cadastro de Alunos (CRUD + Classe + Relatórios)</title>
+</head>
+<body>
+<h1>Cadastro de Alunos</h1>
+
+<!-- Exercício 1: Formulário (sem CSS) -->
+<form id="formAluno">
+<label for="nome">Nome</label>
+<input id="nome" type="text" required />
+
+<label for="idade">Idade</label>
+<input id="idade" type="number" min="0" required />
+
+<label for="curso">Curso</label>
+<select id="curso" required>
+<option value="">Selecione</option>
+<option>JavaScript</option>
+<option>Python</option>
+<option>Java</option>
+</select>
+
+<label for="nota">Nota Final</label>
+<input id="nota" type="number" step="0.01" min="0" max="10" required />
+
+<button type="submit" id="buttonSalvar">Cadastrar</button>
+<button type="button" id="buttonCancelarEdicao" style="display:none;">Cancelar edição</button>
+</form>
+
+<h2>Alunos cadastrados</h2>
+<table id="tabelaAlunos" border="1" cellpadding="6">
+<thead>
+<tr>
+<th>Nome</th>
+<th>Idade</th>
+<th>Curso</th>
+<th>Nota</th>
+<th>Situação</th>
+<th>Ações</th>
+</tr>
+</thead>
+<tbody id="corpoTabela"></tbody>
+</table>
+
+<!-- Exercício 4: Relatórios -->
+<h2>Relatórios</h2>
+<div>
+<button id="buttonAprovados">Listar aprovados (nota ≥ 7)</button>
+<button id="buttonMediaNotas">Média das notas</button>
+<button id="buttonMediaIdades">Média das idades</button>
+<button id="buttonNomesOrdem">Nomes em ordem alfabética</button>
+<button id="buttonQtdPorCurso">Quantidade por curso</button>
+</div>
+<pre id="saidaRelatorios"></pre>
+
+<!-- JS externo -->
+<script src="/js/aluno.js"></script>
+</body>
+</html>
